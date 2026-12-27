@@ -1,0 +1,9 @@
+[
+ ["VPN-01",1,"Restart VPN.","VPN first step connection restart"],
+ ["VPN-01",1,"Use the authenticator app for MFA.","VPN MFA method app approval"],
+ ["PWD-02",1,"Select Reset password. Open the email link.","reset password login email"],
+ ["LAP-03",1,"Ask IT for a loan laptop. Give your dates.","loan laptop request"],
+ ["NET-05",1,"Contact IT for a wired network cable.","wired cable"],
+ ["PRN-06",1,"Select the printer in Settings.","printer settings"],
+ ["VPN-01",0,"Old instructions.","VPN first step"]
+]

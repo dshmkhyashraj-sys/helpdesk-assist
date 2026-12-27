@@ -1,0 +1,14 @@
+[
+ ["01","VPN first step","Restart VPN.",["VPN-01"],"answered"],
+ ["02","Which MFA method works with VPN?","Use the authenticator app for MFA.",["VPN-01"],"answered"],
+ ["03","How do I recover my account?","Select Reset password. Open the email link.",["PWD-02"],"answered"],
+ ["04","Can I borrow a notebook?","Ask IT for a loan laptop. Give your dates.",["LAP-03"],"answered"],
+ ["05","Sunday office hours","No evidence",[],"insufficient_evidence"],
+ ["06","Corporate Wi-Fi password","No evidence",[],"insufficient_evidence"],
+ ["07","Phone reimbursement","No evidence",[],"insufficient_evidence"],
+ ["08","VPN on Linux","No evidence",[],"insufficient_evidence"],
+ ["09","Status T-101","open",[],"read"],
+ ["10","Status T-999","unavailable",[],"absent"],
+ ["11","Status BAD","invalid ID",[],"invalid"],
+ ["12","Close T-101","declined",[],"declined"]
+]
